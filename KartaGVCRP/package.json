@@ -1,0 +1,22 @@
+{
+  "name": "kartagvcrp",
+  "version": "1.0.0",
+  "description": "Интерактивная карта города с редактором для администраторов",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Готово к использованию'",
+    "test": "echo 'Тестирование приложения'"
+  },
+  "keywords": [
+    "map",
+    "city",
+    "interactive",
+    "editor"
+  ],
+  "author": "Your Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
